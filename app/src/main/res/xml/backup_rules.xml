@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="tempmail_encrypted_credentials.xml" />
+    <exclude domain="database" path="tempmail_sessions.db" />
+    <exclude domain="database" path="tempmail_sessions.db-wal" />
+    <exclude domain="database" path="tempmail_sessions.db-shm" />
+</full-backup-content>

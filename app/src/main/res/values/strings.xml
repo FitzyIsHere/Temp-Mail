@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">TempMail</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_mailboxes">Mailboxes</string>
+
+    <!-- Connection States & Provider -->
+    <string name="status_connecting">Connecting to Mail.tm…</string>
+    <string name="status_connected">Connected · Mail.tm</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_auth_expired">Authentication expired</string>
+    <string name="status_provider_unavailable">Provider unavailable</string>
+    <string name="status_rate_limited">Rate limited</string>
+    <string name="status_local_mock">Local Simulation (Debug)</string>
+    <string name="retry_action">Retry</string>
+    <string name="mock_badge">SIMULATED</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_title">TempMail</string>
+    <string name="home_subtitle">Private 30-minute disposable mailbox</string>
+    <string name="current_mailbox_label">Active Temporary Address</string>
+    <string name="no_active_mailbox">No active mailbox</string>
+    <string name="generate_email">Generate Email</string>
+    <string name="generate_new_email">New Address</string>
+    <string name="copy_email">Copy Email</string>
+    <string name="email_copied">Address copied to clipboard</string>
+    <string name="otp_copied">Verification code copied</string>
+    <string name="expires_in_label">Session expires in</string>
+    <string name="mailbox_expired_label">Session Expired</string>
+    <string name="messages_count_label">Messages</string>
+    <string name="unread_count_label">Unread</string>
+    <string name="refresh_inbox">Refresh</string>
+    <string name="inject_mock_email">Simulate Email</string>
+    <string name="auto_refresh_paused">Polling paused (expired)</string>
+    <string name="view_inbox_cta">Open Inbox</string>
+
+    <!-- Inbox -->
+    <string name="inbox_title">Private Inbox</string>
+    <string name="inbox_empty_title">Waiting for emails</string>
+    <string name="inbox_empty_subtitle">Send an email to your temporary address above. Inbox polls automatically every 15s while active.</string>
+    <string name="inbox_no_mailbox_title">Create a temporary mailbox</string>
+    <string name="inbox_no_mailbox_subtitle">Generate a 30-minute disposable address backed by Mail.tm to start receiving OTPs and verification links.</string>
+    <string name="inbox_expired_title">Mailbox session expired</string>
+    <string name="inbox_expired_subtitle">This 30-minute temporary address has expired. Generate a new address to continue receiving messages.</string>
+    <string name="inbox_search_placeholder">Search sender, subject, or content</string>
+    <string name="inbox_clear_search_cd">Clear search</string>
+    <string name="inbox_filter_all">All</string>
+    <string name="inbox_filter_unread">Unread</string>
+    <string name="inbox_filter_read">Read</string>
+    <string name="inbox_search_empty_title">No matching messages</string>
+    <string name="inbox_search_empty_subtitle">Try another keyword or clear active inbox filters.</string>
+    <string name="inbox_clear_filters">Clear filters</string>
+    <string name="otp_preview_prefix">OTP</string>
+    <string name="verification_link_indicator">Verification link</string>
+    <string name="delete_message_cd">Delete message</string>
+    <string name="delete_message_confirm_title">Delete this message?</string>
+    <string name="delete_message_confirm_body">This removes the email from your inbox and deletes it from the provider if available.</string>
+    <string name="delete_confirm_action">Delete</string>
+    <string name="cancel_action">Cancel</string>
+    <string name="unread_message_cd">Unread message</string>
+    <string name="switch_mailbox_cd">Switch active mailbox</string>
+
+    <!-- Email Detail -->
+    <string name="email_detail_title">Message</string>
+    <string name="back_content_description">Navigate back</string>
+    <string name="extracted_otp_title">Extracted Verification Code</string>
+    <string name="copy_otp_button">Copy Code</string>
+    <string name="verification_links_title">Detected Verification Links</string>
+    <string name="open_verification_link">Open Link</string>
+    <string name="unsafe_link_blocked">Blocked unsafe URL</string>
+    <string name="dismiss_action">Dismiss</string>
+    <string name="view_mode_html">Sanitized HTML</string>
+    <string name="view_mode_plain">Plaintext</string>
+    <string name="from_label">From</string>
+    <string name="to_label">To</string>
+
+    <!-- Link Security Confirmation -->
+    <string name="link_confirm_title">Open Verification Link?</string>
+    <string name="link_confirm_warning">Verify the destination domain before opening external links. Never enter sensitive passwords on unverified sites.</string>
+    <string name="link_confirm_domain">Domain</string>
+    <string name="link_confirm_url">Destination URL</string>
+    <string name="link_confirm_open">Open in Browser</string>
+    <string name="link_confirm_cancel">Cancel</string>
+
+    <!-- Mailbox Management -->
+    <string name="mailboxes_title">Mailboxes</string>
+    <string name="mailboxes_subtitle">30-minute local session policy</string>
+    <string name="status_active">Active</string>
+    <string name="status_expired">Expired</string>
+    <string name="delete_mailbox">Delete mailbox</string>
+    <string name="mailboxes_empty_title">No mailbox sessions</string>
+    <string name="mailboxes_empty_subtitle">Tap Generate Email to create a 30-minute temporary address.</string>
+    <string name="active_session_badge">Selected</string>
+
+    <!-- Mock Injection (Debug only) -->
+    <string name="inject_sheet_title">Simulate Incoming Email</string>
+    <string name="inject_sheet_subtitle">Debug-only local injector for testing OTP extraction, verification link detection, and HTML sanitization.</string>
+
+    <!-- Theme Toggle -->
+    <string name="toggle_theme_cd">Switch light or dark theme</string>
+
+    <!-- Phase 4: Notifications (Optional & Privacy-First) -->
+    <string name="notifications_section_title">Incoming Email Alerts</string>
+    <string name="notifications_toggle_desc">Notify during active foreground sessions. Lock screen hides OTPs and message content (Mail.tm has no push).</string>
+    <string name="notifications_permission_denied">Notification permission denied. Enable it in system settings to receive alerts.</string>
+    <string name="notification_channel_name">Incoming Temporary Emails</string>
+    <string name="notification_channel_desc">Privacy-safe alerts when new messages arrive for your active temporary mailbox</string>
+    <string name="notification_public_title">TempMail</string>
+    <string name="notification_public_body">New temporary email received</string>
+    <string name="notification_private_title">New temporary email</string>
+    <string name="notification_private_single_body">1 new message arrived for %1$s</string>
+    <string name="notification_private_multi_body">%1$d new messages arrived for %2$s</string>
+
+    <!-- Phase 4: Advanced Multiple Mailbox Management -->
+    <string name="mailboxes_search_placeholder">Filter mailboxes by address</string>
+    <string name="mailboxes_active_group">Active Sessions (%1$d)</string>
+    <string name="mailboxes_expired_group">Expired Sessions (%1$d)</string>
+    <string name="mailboxes_more_actions_cd">Mailbox actions</string>
+    <string name="mailbox_copy_address_action">Copy address</string>
+    <string name="mailbox_open_inbox_action">Open inbox</string>
+    <string name="delete_mailbox_confirm_title">Delete this mailbox?</string>
+    <string name="delete_mailbox_confirm_body">This permanently removes %1$s, its cached messages, and encrypted credentials from this device.</string>
+    <string name="unread_badge_count">%1$d unread</string>
+
+    <!-- Phase 4: Improved Email Reading Experience -->
+    <string name="detail_empty_body_title">No readable content</string>
+    <string name="detail_empty_body_subtitle">This message did not include plaintext or HTML body content.</string>
+    <string name="detail_plaintext_only_note">Plaintext only — sender did not include HTML content.</string>
+    <string name="detail_copy_body_action">Copy Body</string>
+    <string name="detail_body_copied">Message body copied</string>
+</resources>

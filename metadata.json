@@ -1,0 +1,6 @@
+{
+  "name": "TempMail",
+  "description": "Private temporary email client with 30-minute Mail.tm disposable mailboxes, OTP extraction, sanitized HTML viewing, and verification link security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

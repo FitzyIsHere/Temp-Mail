@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="tempmail_encrypted_credentials.xml" />
+        <exclude domain="database" path="tempmail_sessions.db" />
+        <exclude domain="database" path="tempmail_sessions.db-wal" />
+        <exclude domain="database" path="tempmail_sessions.db-shm" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="tempmail_encrypted_credentials.xml" />
+        <exclude domain="database" path="tempmail_sessions.db" />
+        <exclude domain="database" path="tempmail_sessions.db-wal" />
+        <exclude domain="database" path="tempmail_sessions.db-shm" />
+    </device-transfer>
+</data-extraction-rules>
